@@ -71,17 +71,22 @@ void    handle_lifeline(game_t *g, int lifeline)
     } else if (lifeline == 3) {
         int correct;
         int spread;
+        int left;
 
         correct = 55 + (rand() % 30);
         g->audience[q->answer] = correct;
         spread = 100 - correct;
+        left = 0;                       /* wrong answers still showing */
+        for (i = 0; i < 4; i++)
+            if (i != q->answer && !g->hidden[i])
+                left++;
         for (i = 0; i < 4; i++) {
             if (i == q->answer)
                 continue;
             if (g->hidden[i]) {
                 g->audience[i] = 0;
             } else {
-                int portion = spread / 3;
+                int portion = spread / left--;
                 g->audience[i] = portion;
                 spread -= portion;
             }

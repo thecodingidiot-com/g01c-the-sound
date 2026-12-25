@@ -1,5 +1,5 @@
 #!/bin/bash
-# Generate background PNGs and set up font for g01b.
+# Generate the background PNGs for g01c.
 #
 # Each background is 800x600 with four coloured zones:
 #   question zone  (0,0)-(559,179)   — prize + question text
@@ -7,9 +7,8 @@
 #   help zone      (0,420)-(559,599) — phone hint / audience
 #   ladder panel   (562,0)-(799,599) — money tree (always visible)
 #
-# Font: copies UbuntuMono-R.ttf as assets/font.ttf.
-# Replace with Px437 IBM EGA 8x14 from int10h.org (CC BY-SA 4.0, VileR)
-# for the intended retro look.
+# The font, assets/font.ttf, ships with the repository: Px437 IBM EGA 8x14
+# from int10h.org (CC BY-SA 4.0, VileR).
 
 set -e
 
