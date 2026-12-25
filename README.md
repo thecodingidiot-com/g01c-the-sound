@@ -48,7 +48,10 @@ void   stop_music(pid_t pid);
 start_music("music/tier1.wav")`. In `game_free`, call
 `stop_music(g->music_pid)`. In `next_question`, stop the current track
 and start the next when `g->level` reaches 5 (tier2) or 10 (tier3);
-stop and set `music_pid` to 0 when `g->level >= LEVELS`.
+stop and set `music_pid` to 0 when `g->level >= LEVELS`. In
+`evaluate_answer`, do the same on a wrong answer.
+
+**main.c** — on `W`, stop the music and set `music_pid` to 0.
 
 **Makefile** — add `music.c` to `SRCS` and
 `-D_POSIX_C_SOURCE=200112L` to `CFLAGS`.
