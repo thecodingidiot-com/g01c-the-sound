@@ -91,6 +91,8 @@ void    handle_lifeline(game_t *g, int lifeline)
 
 void    next_question(game_t *g)
 {
+    if (SAFE[g->level])
+        g->safe_level = g->level;   /* passed a safe level: bank its prize */
     g->level++;
     if (g->level >= LEVELS) {
         stop_music(g->music_pid);
@@ -109,7 +111,5 @@ void    next_question(game_t *g)
     tci_bzero(g->audience, sizeof(g->audience));
     g->phone_active = 0;
     g->pending = 0;
-    if (SAFE[g->level])
-        g->safe_level = g->level;
     g->state = STATE_QUESTION;
 }
