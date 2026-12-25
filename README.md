@@ -94,8 +94,8 @@ directory, `aplay` installed, and the `fixtures/` directory alongside.
 Three test categories run sequentially:
 
 1. **Game logic** — load\_questions, game\_init state, safe\_level
-   advancement, lifeline bitfield, evaluate\_answer transitions.
-   Headless — no SDL2 headers compiled.
+   advancement (banked once a safe level is passed), lifeline bitfield,
+   evaluate\_answer transitions. Headless — no SDL2 headers compiled.
 2. **Music module** — `start_music` returns a valid PID; the `aplay`
    process is alive immediately after; `stop_music` kills it; no zombie
    is left.
