@@ -8,14 +8,15 @@ by a forked `aplay` process.
 
 ## Follow my journey
 
-Clone this repo and copy `test.sh` into your working directory. Work
-through the chapter's implementation pages, then run the tester:
+Work through the chapter's implementation pages, then clone this repo and
+run its tester from your working directory:
 
 ```bash
+cd ~
 git clone https://github.com/thecodingidiot-com/g01c-the-sound.git
-cp g01c-the-sound/test.sh ~/g01c-practice/
 cd ~/g01c-practice
-bash test.sh
+cp libtci/libtci.a libtci/libtciutil.a .
+bash ~/g01c-the-sound/test.sh
 ```
 
 ---
@@ -107,14 +108,15 @@ Three test categories run sequentially:
 ### Music
 
 The three tracks in `solution/music/` are by Kevin MacLeod
-(incompetech.com), licensed under Creative Commons Attribution 4.0:
-<http://creativecommons.org/licenses/by/4.0/>
+(<https://incompetech.com>), licensed under Creative Commons Attribution 4.0:
+<https://creativecommons.org/licenses/by/4.0/>. Each is trimmed to 60
+seconds.
 
 | File | Track | Use |
 | --- | --- | --- |
-| `tier1.wav` | "Local Forecast" | Easy questions (levels 1–5) |
-| `tier2.wav` | "Investigations" | Mid-game (levels 6–10) |
-| `tier3.wav` | "Volatile Reaction" | Final questions (levels 11–15) |
+| `tier1.wav` | ["Local Forecast"](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300010) | Easy questions (levels 1–5) |
+| `tier2.wav` | ["Investigations"](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100646) | Mid-game (levels 6–10) |
+| `tier3.wav` | ["Volatile Reaction"](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400039) | Final questions (levels 11–15) |
 
 ### Background images and font
 

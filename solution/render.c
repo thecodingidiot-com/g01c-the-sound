@@ -251,7 +251,7 @@ static void draw_gameover(game_t *g)
 {
     const char  *prize;
 
-    prize = g->safe_level >= 0 ? PRIZES[g->safe_level] : "£0";
+    prize = g->level > 0 ? PRIZES[g->level - 1] : "£0"; /* last question answered */
     draw_string(g, PAD, Q_Y, "You walk away with:");
     draw_string(g, PAD, ANS_Y, prize);
     draw_string(g, PAD, HELP_Y + PAD, "Press Escape to quit.");
