@@ -32,6 +32,8 @@ static void handle_question(game_t *g, SDL_Keycode sym)
     } else if (sym == SDLK_3) {
         handle_lifeline(g, 3);
     } else if (sym == SDLK_w) {
+        stop_music(g->music_pid);
+        g->music_pid = 0;
         g->state = STATE_GAMEOVER;
     }
 }

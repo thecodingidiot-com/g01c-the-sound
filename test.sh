@@ -323,7 +323,7 @@ TEST_C
         return
     fi
 
-    ln -sf "$FIXTURES" fixtures 2>/dev/null || true
+    ln -sfn "$FIXTURES" fixtures 2>/dev/null || true
 
     local output
     output=$(/tmp/g01c_logic_tester 2>&1)
@@ -536,7 +536,7 @@ TIER_C
         return
     fi
 
-    ln -sf "$FIXTURES" fixtures 2>/dev/null || true
+    ln -sfn "$FIXTURES" fixtures 2>/dev/null || true
 
     local output
     output=$(/tmp/g01c_tier_tester 2>&1)

@@ -39,8 +39,11 @@ void    evaluate_answer(game_t *g)
     q = g->questions[g->level];
     if (g->pending - 'A' == q->answer)
         g->state = STATE_CORRECT;
-    else
+    else {
+        stop_music(g->music_pid);
+        g->music_pid = 0;
         g->state = STATE_WRONG;
+    }
 }
 
 void    handle_lifeline(game_t *g, int lifeline)
